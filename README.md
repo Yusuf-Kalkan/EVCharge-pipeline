@@ -6,9 +6,9 @@ EVCharge tracks how Türkiye’s electric vehicle charging network changes over 
 
 ## What the pipeline captured
 
-The initial national pull on **29 November 2026** downloaded **17,872 station records across 179 pages**. The chart shows verified AWS runs from **1–9 December 2026**. Across nine scheduled runs, the feed reported **268 changes**: 100 additions, 120 updates, and 48 removals. The modeled inventory went from **17,870 to 17,922 stations**.
+The initial national pull on **29 November 2026** downloaded **17,872 station records across 179 pages**. The chart shows verified AWS runs from **1–13 December 2026**. Across 13 verified runs, the feed reported **1,298 change events**: 162 additions, 1,073 updates, and 63 removals. The modeled inventory rose from **17,870 to 17,969 stations**.
 
-![Daily station additions, updates, removals, and total inventory for 1–9 December 2026](docs/assets/daily-station-changes.png)
+![Daily station additions, updates, removals, and total inventory for 1–13 December 2026](docs/assets/daily-station-changes.png)
 
 These counts describe records observed in the source feed. A record update can represent a correction to published station information. Visitor counts and charging sessions are outside this feed.
 
