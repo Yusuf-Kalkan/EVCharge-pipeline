@@ -1,0 +1,12 @@
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+work/
+audit_output/
+*.duckdb
+*.duckdb.*
+*.parquet
+*.pem
+*.key

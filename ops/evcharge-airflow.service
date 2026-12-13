@@ -1,0 +1,13 @@
+[Unit]
+Description=EVCharge Airflow scheduler
+
+[Service]
+Type=simple
+WorkingDirectory=%h/EVCharge-pipeline
+ExecStart=/usr/bin/bash outputs/airflow_local.sh start
+Restart=on-failure
+RestartSec=15s
+UMask=0077
+
+[Install]
+WantedBy=default.target
